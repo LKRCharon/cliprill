@@ -11,7 +11,7 @@ let package = Package(
         .library(name: "CliprillCore", targets: ["CliprillCore"])
     ],
     dependencies: [
-        .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", exact: "0.12.1"),
+        .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", exact: "1.0.0"),
         .package(path: "Vendor/KeyboardShortcuts")
     ],
     targets: [
